@@ -10,11 +10,13 @@ Atuo na operação de TI em uma instituição de ensino superior, com experiênc
 
 Escrevo guias para profissionais e estudantes de TI, com situações fictícias e exemplos de como investigar problemas e tomar decisões de operação.
 
-- [VLAN na prática](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/vlan-access-trunk.md) · Como localizar uma falha entre a estação e o gateway.
-- [Capacidade no Proxmox VE](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/proxmox-capacidade-vm.md) · Como decidir se o ambiente comporta mais uma VM.
-- [Triagem no Windows Server](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/windows-server-triagem-servicos.md) · O que verificar antes de reiniciar um serviço.
+### Publicações recentes
 
-O [índice completo](https://github.com/alysoncesarsena/infraestrutura-em-pratica#guias) inclui também Active Directory, diagnóstico de DNS e planejamento de restauração.
+- [VPN conectada sem acesso](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/vpn-conectada-sem-acesso.md) · Como distinguir falhas de resolução, rota e acesso à aplicação.
+- [Triagem no Microsoft 365](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/microsoft-365-triagem-incidentes.md) · Como delimitar um incidente no Teams e consultar a saúde do serviço.
+- [Janela de manutenção no Proxmox VE](https://github.com/alysoncesarsena/infraestrutura-em-pratica/blob/main/guias/proxmox-janela-manutencao.md) · Como organizar o teste de aceite e reservar tempo para reversão.
+
+O [índice completo](https://github.com/alysoncesarsena/infraestrutura-em-pratica#guias) reúne nove guias, incluindo AD DS, VLANs, DNS, Windows Server, capacidade de VMs e restauração.
 
 ## Áreas de atuação
 
