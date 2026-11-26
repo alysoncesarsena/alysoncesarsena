@@ -1,28 +1,20 @@
 # Alyson César Sena
 
-**Infraestrutura de TI, redes e desenvolvimento de software.**
+**Infraestrutura de TI · Redes · Desenvolvimento web**
 
-Atuo em ambientes corporativos de TI de uma instituição de ensino superior, com experiência em administração de sistemas, suporte avançado, redes, servidores, virtualização e continuidade operacional. Também desenvolvo aplicações web, conectando necessidades de operação a soluções de software.
+Atuo com infraestrutura e operação de TI em ambiente de ensino superior. Minha experiência reúne administração de servidores, redes, virtualização e suporte avançado. Também desenvolvo aplicações web, aproximando necessidades operacionais de soluções de software.
 
 ## Áreas de atuação
 
-- **Infraestrutura e sistemas:** Windows Server, Active Directory, servidores, serviços de rede, Microsoft 365 e suporte a ambientes corporativos.
-- **Redes e operação:** redes corporativas, VLANs, VPNs, switches, firewalls, backup e recuperação.
-- **Virtualização:** Proxmox VE e administração de ambientes virtualizados.
-- **Desenvolvimento:** aplicações web com TypeScript, React, Next.js e PostgreSQL.
+- **Servidores e identidades:** Windows Server, Active Directory, serviços de rede e Microsoft 365.
+- **Redes e segurança:** VLANs, VPNs, switches, firewalls e diagnóstico de conectividade.
+- **Virtualização e continuidade:** Proxmox VE, backup, recuperação e administração de ambientes virtualizados.
+- **Desenvolvimento web:** TypeScript, React, Next.js e PostgreSQL.
 
-## Tecnologias
+## Conteúdo técnico
 
-<p>
-  <img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-12324A?style=flat-square" />
-  <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-12324A?style=flat-square" />
-  <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-145A76?style=flat-square" />
-  <img alt="Microsoft 365" src="https://img.shields.io/badge/Microsoft%20365-145A76?style=flat-square" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-087A96?style=flat-square" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-087A96?style=flat-square" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-087A96?style=flat-square" />
-</p>
+[Infraestrutura em prática](https://github.com/alysoncesarsena/infraestrutura-em-pratica) reúne guias sobre AD DS, diagnóstico de DNS e planejamento de restauração, com exemplos fictícios e foco em raciocínio técnico.
 
-## Contato profissional
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/alyson-c%C3%A9sar-sena-975494178/)
